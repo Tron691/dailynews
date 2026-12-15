@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My News</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>My News</h1>
+    <nav id="tabs">
+      <button data-category="india" class="active">🇮🇳 India</button>
+      <button data-category="canada">🇨🇦 Canada</button>
+      <button data-category="world">🌍 World</button>
+    </nav>
+  </header>
+
+  <main>
+    <p id="status">Loading...</p>
+    <ul id="news-list"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
